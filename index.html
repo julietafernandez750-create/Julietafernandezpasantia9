@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajo Práctico N°9 - Julieta Fernández</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Trabajo Práctico N°9</h1>
+        <h2>Formularios y CSS Grid</h2>
+    </header>
+
+    <main class="contenedor">
+        <form action="https://formspree.io/f/mjkvnjko" method="POST" class="formulario">
+            <!-- Datos personales -->
+            <fieldset>
+                <legend>Datos Personales</legend>
+
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej: Julieta Fernández" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="Ej: julieta@gmail.com" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ej: 11 5555-5555" pattern="[0-9]{2} [0-9]{4}-[0-9]{4}" required>
+            </fieldset>
+
+            <!-- Servicio -->
+            <fieldset>
+                <legend>Información del Servicio</legend>
+
+                <label for="tipo">Tipo de servicio:</label>
+                <select id="tipo" name="tipo" required>
+                    <option value="">Seleccioná una opción</option>
+                    <option value="diseño">Diseño Web</option>
+                    <option value="programacion">Programación</option>
+                    <option value="marketing">Marketing Digital</option>
+                    <option value="otros">Otros</option>
+                </select>
+
+                <label for="experiencia">Años de experiencia:</label>
+                <input type="number" id="experiencia" name="experiencia" min="0" max="40" required>
+            </fieldset>
+
+            <!-- Mensaje -->
+            <fieldset>
+                <legend>Mensaje</legend>
+
+                <label for="mensaje">Descripción del servicio:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Contanos sobre tu experiencia o servicio..." required></textarea>
+            </fieldset>
+
+            <button type="submit" class="boton">Enviar Formulario</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Trabajo realizado por Julieta Fernández - 6° año</p>
+    </footer>
+</body>
+</html>

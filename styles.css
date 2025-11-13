@@ -1,0 +1,102 @@
+/* --- Estilos generales --- */
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f9f8ff;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: linear-gradient(90deg, #7b68ee, #ba55d3);
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+h2 {
+    font-weight: 400;
+}
+
+/* --- Usando CSS Grid para el formulario --- */
+.contenedor {
+    display: grid;
+    place-items: center;
+    margin: 30px;
+}
+
+.formulario {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 30px;
+    width: 80%;
+    max-width: 600px;
+    display: grid;
+    gap: 20px;
+}
+
+fieldset {
+    border: 2px solid #d8bfd8;
+    border-radius: 10px;
+    padding: 15px 20px;
+    display: grid;
+    gap: 10px;
+}
+
+legend {
+    color: #6a5acd;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+label {
+    text-align: left;
+    font-weight: 500;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #9370db;
+    outline: none;
+    box-shadow: 0 0 5px rgba(147, 112, 219, 0.5);
+}
+
+/* --- Botón --- */
+.boton {
+    background: #7b68ee;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.boton:hover {
+    background: #9370db;
+}
+
+/* --- Footer --- */
+footer {
+    background: #eee;
+    color: #555;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
